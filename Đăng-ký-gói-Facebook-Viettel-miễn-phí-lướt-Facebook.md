@@ -12,7 +12,7 @@ Gói Facebook Viettel ngày phù hợp với những người dùng cần sử d
 
 **FB1N gửi 191**
 
-**2. Gói cước Facebook Viettel tuần**
+**2. [Gói cước 4G Facebook Viettel](http://dichvu4gmobilect.over-blog.com/2017/06/dang-ky-4g-goi-facebook-viettel-sieu-ti-t-ki-m.html) tuần**
 
 Nếu khách hàng là tín đồ của Facebook thì đừng bỏ qua gói cước này nhé. Gói cước 4G Facebook tuần sẽ  giúp bạn online facebook không giới hạn cả tuần chỉ với 15.000đ. Để đăng ký gói cước khách hàng soạn tin nhắn:
 
