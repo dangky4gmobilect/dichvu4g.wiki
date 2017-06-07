@@ -43,4 +43,4 @@ Tên gói cước: MT30, cách đăng ký: MT30 gửi 191, dung lượng mua th�
 
 – **[cách kiểm tra dung lượng data 4G Viettel](https://dangky4g.vn/cach-kiem-tra-dung-luong-data-4g-viettel.html)** còn lại bạn hãy soạn tin nhắn: KTTK gửi 191.
 
-Chúc các bạn đăng ký gói cước 4G Viettel dành cho thuê bao trả sau thành công. Hy vọng bạn sẽ có những phút giây lướt Internet thật sự thoải mái, bổ ích và tiết kiệm.
+Chúc các bạn **[đăng ký gói cước 4G Viettel dành cho thuê bao trả sau](https://dangky4gvn.quora.com/C%C3%A1ch-%C4%91%C4%83ng-k%C3%BD-4G-D%E1%BB%8Bch-v%E1%BB%A5-4G-LTE-Viettel-cho-thu%C3%AA-bao-tr%E1%BA%A3-sau)** sau thành công. Hy vọng bạn sẽ có những phút giây lướt Internet thật sự thoải mái, bổ ích và tiết kiệm.
