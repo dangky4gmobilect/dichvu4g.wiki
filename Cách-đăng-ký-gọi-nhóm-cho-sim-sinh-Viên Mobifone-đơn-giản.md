@@ -35,4 +35,4 @@ Bên cạnh ưu đãi gọi nhóm sinh viên, các thuê bao hòa mạng Mobifon
 
 + Đăng ký **[gói cước 4g mobi](http://dangky4g.vn/cac-goi-cuoc-4g-mobifone.html)**obifone (Cú pháp: MO MIU gửi 9084, nhận 600MB/30 ngày) chỉ với 50.000 đồng thay vì 70.000 đồng như đối với những thuê bao khác.
 
-Hy vọng qua bài viết đã biết các đăng ký gọi nhóm Sim sinh viên Mobifone để không còn lo ngại về chi phí liên lạc mỗi tháng nữa. Chúc các bạn có quá trình học tập và giải trí hiệu quả, vui vẻ!
+Hy vọng qua bài viết đã biết **[cách đăng ký gọi nhóm cho sim sinh viên Mobifone](https://dangky4gvn.quora.com/C%C3%A1ch-%C4%91%C4%83ng-k%C3%BD-g%E1%BB%8Di-nh%C3%B3m-cho-sim-sinh-Vi%C3%AAn-Mobifone-%C6%B0u-%C4%91%C3%A3i)** để không còn lo ngại về chi phí liên lạc mỗi tháng nữa. Chúc các bạn có quá trình học tập và giải trí hiệu quả, vui vẻ!
