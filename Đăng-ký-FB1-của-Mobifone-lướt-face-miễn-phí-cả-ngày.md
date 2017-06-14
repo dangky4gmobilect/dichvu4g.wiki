@@ -1,5 +1,7 @@
 Mạng xã hội Facebook là ngôi nhà chung của hầu hết các thuê bao di động, đây cũng đồng thời là nơi giao lưu, giải trí, kết bạn, học tập và làm việc… của đông đảo người dùng. Chính vì sự “lấn sân” và chiếm lĩnh một vai trò ngày càng quan trọng trong cuộc sống hiện tại, Mobifone đã triển khai cung cấp gói cước data Facebook với mong muốn đem lại cho khách hàng những trải nghiệm trọn vẹn trên trang mạng xã hội này mà không lo gián đoạn vì hết dung lượng hay phát sinh cước tiêu dùng cao vượt khả năng chi trả.
 
+- **[Cách đăng ký gọi nhóm cho sim sinh Viên Mobifone đơn giản](https://github.com/dangky4gmobilect/dichvu4g/wiki/C%C3%A1ch-%C4%91%C4%83ng-k%C3%BD-g%E1%BB%8Di-nh%C3%B3m-cho-sim-sinh-Vi%C3%AAn%C2%A0Mobifone-%C4%91%C6%A1n-gi%E1%BA%A3n)**
+
 Đối với những khách hàng chỉ thỉnh thoảng phát sinh nhu cầu lướt Facebook trong ngày, gói FB1 Mobifone sẽ là sự lựa chọn hữu ích nhất. Bởi lẽ gói cước này có chu kỳ ngắn hạn, cước phí rẻ, không yêu cầu đăng ký gói 4G Mobifone nền và đặc biệt khách hàng được trải nghiệm Facebook tốc độ cao cả ngày mà không bị giới hạn dung lượng.
 
 **Cú pháp đăng ký **[gói Facebook Data Mobifone 1 ngày](https://dangky4g.vn/dang-ky-goi-cuoc-fb1-mobifone-goi-4g-facebook-mobifone-1-ngay.html)****
