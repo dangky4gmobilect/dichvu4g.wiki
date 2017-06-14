@@ -2,6 +2,8 @@ Tham gia khuyến mãi của Mobifone thuê bao của bạn sẽ nhanh chóng gi
 
 Nhà mạng đang tổ chức triển khai **[chương trình Mobifone khuyến mãi ngày 15/6](https://dangky4g.vn/khuyen-mai-nap-the-mobifone-15-6-tang-50-gia-tri-the-nap.html)** đến khách hàng đang sử dụng sim trả trước khi khách hàng nhận được tin nhắn mời tham gia khuyến mãi. Với ưu đãi cộng 50% giá trị thẻ nạp sẽ giúp các bạn bổ sung thật nhiều năng lượng cho thuê bao của mình để có thể thỏa mái gọi, nhắn tin hay sử dụng các dịch vụ tiện ích khác mà nhà mạng đang cung cấp.
 
+**[Đăng ký FB1 Mobifone lướt Facebook miễn phí cả ngày](https://github.com/dangky4gmobilect/dichvu4g/wiki/%C4%90%C4%83ng-k%C3%BD-FB1-c%E1%BB%A7a-Mobifone-l%C6%B0%E1%BB%9Bt-face-mi%E1%BB%85n-ph%C3%AD-c%E1%BA%A3-ng%C3%A0y)**
+
 Cùng tìm hiểu để biết xem mình có thuộc đối tượng được tham gia hay không và nạp thẻ ngay nào!
 
 **Mobifone khuyến mãi 50% giá trị thẻ nạp ngày 15/6/2017**
