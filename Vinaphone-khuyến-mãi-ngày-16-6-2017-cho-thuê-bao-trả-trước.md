@@ -4,9 +4,7 @@ Nếu bạn đang cần nạp thẻ để cải thiện số tiền trong tài k
 
 - **[Mobifone khuyến mãi 50% giá trị thẻ nạp ngày 15/6/2017](https://github.com/dangky4gmobilect/dichvu4g/wiki/Mobifone-t%E1%BA%B7ng-50%25-th%E1%BA%BB-n%E1%BA%A1p-ng%C3%A0y-15-6-2017---4G-Mobifone)**
 
-[vinaphone-khuyen-mai-16/6/2017](https://dangky4g.vn/wp-content/uploads/2017/06/vinaphone-khuyen-mai-ngay-16-6-2017.png)
-
-**Cùng theo dõi bài viết dưới đây để biết thông tin chi tiết chương trình khuyến mãi Vinaphone ngày 16/6/2017 nhé!**
+[vinaphone-khuyen-mai-15/6](http://4gvinaphone.com/wp-content/uploads/2017/06/vinaphone-khuyen-mai-ngay-16-6-2017.png)
 
 **Thông tin chi tiết chương trình Vinaphone khuyến mãi tặng 50% giá trị thẻ nạp ngày 16/6/2017**
 
