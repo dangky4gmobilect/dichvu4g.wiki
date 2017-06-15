@@ -4,8 +4,6 @@ Nếu bạn đang cần nạp thẻ để cải thiện số tiền trong tài k
 
 - **[Mobifone khuyến mãi 50% giá trị thẻ nạp ngày 15/6/2017](https://github.com/dangky4gmobilect/dichvu4g/wiki/Mobifone-t%E1%BA%B7ng-50%25-th%E1%BA%BB-n%E1%BA%A1p-ng%C3%A0y-15-6-2017---4G-Mobifone)**
 
-[vinaphone-khuyen-mai-15/6](http://4gvinaphone.com/wp-content/uploads/2017/06/vinaphone-khuyen-mai-ngay-16-6-2017.png)
-
 **Thông tin chi tiết chương trình Vinaphone khuyến mãi tặng 50% giá trị thẻ nạp ngày 16/6/2017**
 
 – Thời gian khuyến mãi Vinaphone: chương trình diễn ra trong 24h từ 00:00 đến 23h59 duy nhất ngày 16/6/2017.
