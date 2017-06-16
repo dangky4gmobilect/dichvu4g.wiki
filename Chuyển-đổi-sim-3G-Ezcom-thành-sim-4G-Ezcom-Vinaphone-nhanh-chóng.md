@@ -6,7 +6,7 @@ Khách hàng muốn được trải nghiệm mạng 4G trên thiết bị máy t
 
 **Cách chuyển đổi Sim 3G Ezcom thành sim 4G [ezcom cua vinaphone](https://dangky4g.vn/dang-ky-goi-cuoc-4g-ezcom-vinaphone.html)**
 
-Thực hiện chuyển đổi sim 3G Ezcom sang 4G Ezcom có 2 trường hợp đó là đối với sim đã đăng ký chính chủ và sim chưa đăng ký chính chủ. Cả 2 trường hợp này khách hàng đều mang đến cửa hàng Vinaphone trên toàn quốc để tiến hành chuyển đổi sang sim 4G Ezcom, tuy nhiên thủ tục thực hiện khác nhau. Sau đây là hướng dẫn chi tiết.
+Thực hiện **[chuyển đổi sim 3G Ezcom sang 4G Ezcom](https://dangky4g.vn/cach-doi-sim-3g-ezcom-thanh-sim-4g-ezcom-vinaphone.html)** có 2 trường hợp đó là đối với sim đã đăng ký chính chủ và sim chưa đăng ký chính chủ. Cả 2 trường hợp này khách hàng đều mang đến cửa hàng Vinaphone trên toàn quốc để tiến hành chuyển đổi sang sim 4G Ezcom, tuy nhiên thủ tục thực hiện khác nhau. Sau đây là hướng dẫn chi tiết.
 
 Chắc hẳn quý khách hàng đều biết đến chức năng của sim Ezcom Vinaphone đó là loại sim được sử dụng để truy cập 3G rất tiện lợi và tiết kiệm chi phí. Sim được sử dụng dành riêng cho các thiết bị di động như máy tính bảng, thiết bị USB 3G, thiết bị Ezcom, thiết bị phát sóng Wifi 3G,… Vì thế, sau khi mạng 4G đưa vào sử dụng nhà mạng Vinaphone đã hỗ trợ khách hàng thực hiện đổi sim 3G Ezcom của Vinaphone thành sim 4G Ezcom để có **[cach dang ky 4g vina](https://dangky4g.vn/cach-dang-ky-4g-vinaphone.html)** và trải nghiệm mạng 4G LTE
 
